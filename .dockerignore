@@ -1,0 +1,16 @@
+# 🔐 Secrets & local state
+.env
+.venv/
+venv/
+transcripts/
+output/
+.pytest_cache/
+
+# 🐍 Python caches
+__pycache__/
+*.py[cod]
+
+# 🛠️ Tools & editors
+.vscode/
+.idea/
+.DS_Store

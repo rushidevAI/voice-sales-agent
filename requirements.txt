@@ -1,0 +1,5 @@
+livekit-agents[google,deepgram,cartesia,silero]>=1.9,<2
+python-dotenv>=1.0
+
+# Optional: background noise removal (set ENABLE_NOISE_CANCELLATION=1, needs LiveKit Cloud)
+# livekit-plugins-noise-cancellation>=0.3

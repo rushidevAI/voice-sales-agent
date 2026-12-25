@@ -1,0 +1,19 @@
+# 🔐 Secrets — never commit these
+.env
+
+# 🐍 Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 🛠️ Tools / editors
+.vscode/
+.idea/
+.DS_Store
+
+# 🧪 Test & local runtime files
+.pytest_cache/
+transcripts/*.json
+output/*.docx

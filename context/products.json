@@ -1,0 +1,369 @@
+
+{
+  "_sample": "SAMPLE_CONTENT - Replace with real product and pricing data before production, then remove this line.",
+  "company": {
+    "name": "Acme Business Software",
+    "industry": "SaaS and Business Management Software",
+    "description": "We provide business management software designed to help companies automate operations, manage customers, organize projects, and improve productivity.",
+    "currency": "USD",
+    "billing_cycle": ["monthly", "yearly"],
+    "sales_channels": [
+      "website",
+      "email",
+      "live_chat",
+      "whatsapp",
+      "phone"
+    ]
+  },
+
+  "products": [
+    {
+      "product_id": "PS001",
+      "name": "Premium Software Suite",
+      "category": "Business Management Software",
+      "status": "active",
+
+      "short_description": "An all-in-one business management platform for managing customers, invoices, projects, employees, and business operations.",
+
+      "long_description": "Premium Software Suite is designed for startups, small businesses, growing companies, and large enterprises. It provides centralized tools to manage customer relationships, automate invoicing, organize projects, connect external applications, and improve team collaboration.",
+
+      "target_customers": [
+        "Startups",
+        "Small businesses",
+        "Medium-sized businesses",
+        "Large enterprises",
+        "Freelancers",
+        "Agencies",
+        "Consulting companies"
+      ],
+
+      "problems_solved": [
+        "Manual business management",
+        "Disorganized customer information",
+        "Time-consuming invoicing",
+        "Poor project coordination",
+        "Disconnected business applications",
+        "Limited team collaboration"
+      ],
+
+      "key_benefits": [
+        "Centralized business management",
+        "Improved team productivity",
+        "Simplified customer management",
+        "Organized project workflows",
+        "Reduced repetitive administrative work",
+        "Better business visibility"
+      ],
+
+      "plans": [
+        {
+          "plan_id": "BASIC001",
+          "name": "Basic",
+          "price_usd_per_month": 99,
+          "yearly_price_usd": 990,
+
+          "description": "Essential business management tools for startups and small businesses.",
+
+          "recommended_for": [
+            "Freelancers",
+            "Startups",
+            "Small businesses",
+            "Small teams"
+          ],
+
+          "user_limit": 5,
+
+          "features": [
+            {
+              "name": "Customer Management",
+              "description": "Store and organize customer information in one place."
+            },
+            {
+              "name": "Invoicing",
+              "description": "Create and manage business invoices."
+            },
+            {
+              "name": "Business Dashboard",
+              "description": "View essential business information from a centralized dashboard."
+            },
+            {
+              "name": "Team Access",
+              "description": "Allow up to five users to access the platform."
+            }
+          ],
+
+          "support": {
+            "type": "Standard Support",
+            "availability": "Business hours"
+          },
+
+          "limitations": [
+            "Maximum 5 users",
+            "No built-in project management",
+            "No advanced integrations",
+            "No enterprise single sign-on"
+          ]
+        },
+
+        {
+          "plan_id": "PRO001",
+          "name": "Pro",
+          "price_usd_per_month": 199,
+          "yearly_price_usd": 1990,
+
+          "description": "Advanced business management tools for growing companies and larger teams.",
+
+          "recommended_for": [
+            "Growing startups",
+            "Marketing agencies",
+            "Consulting companies",
+            "Medium-sized businesses"
+          ],
+
+          "user_limit": 25,
+
+          "features": [
+            {
+              "name": "Everything in Basic",
+              "description": "Includes all Basic plan features."
+            },
+            {
+              "name": "Project Management",
+              "description": "Organize projects, track tasks, and manage team responsibilities."
+            },
+            {
+              "name": "Application Integrations",
+              "description": "Connect supported third-party business applications."
+            },
+            {
+              "name": "Advanced Dashboard",
+              "description": "Access additional business performance information."
+            },
+            {
+              "name": "Team Collaboration",
+              "description": "Coordinate work across teams and projects."
+            }
+          ],
+
+          "support": {
+            "type": "Priority Support",
+            "availability": "Business hours"
+          },
+
+          "limitations": [
+            "Maximum 25 users",
+            "No enterprise single sign-on",
+            "No unlimited user access"
+          ]
+        },
+
+        {
+          "plan_id": "ENTERPRISE001",
+          "name": "Enterprise",
+          "price_usd_per_month": 299,
+          "yearly_price_usd": 2990,
+
+          "description": "A comprehensive business management solution for large organizations requiring advanced access management and support.",
+
+          "recommended_for": [
+            "Large businesses",
+            "Enterprise organizations",
+            "Multinational companies",
+            "Organizations with large teams"
+          ],
+
+          "user_limit": "Unlimited",
+
+          "features": [
+            {
+              "name": "Everything in Pro",
+              "description": "Includes all Pro plan features."
+            },
+            {
+              "name": "Unlimited Users",
+              "description": "Allow unlimited team members to access the platform."
+            },
+            {
+              "name": "Single Sign-On",
+              "description": "Centralize employee authentication through supported SSO providers."
+            },
+            {
+              "name": "Priority Support",
+              "description": "Receive priority assistance from the support team."
+            },
+            {
+              "name": "Advanced Administration",
+              "description": "Manage organizational access and user permissions."
+            }
+          ],
+
+          "support": {
+            "type": "Priority Enterprise Support",
+            "availability": "Business hours"
+          },
+
+          "limitations": [
+            "Custom enterprise requirements may require separate discussion."
+          ]
+        }
+      ],
+
+      "add_ons": [
+        {
+          "name": "Additional Training",
+          "description": "Additional assistance for teams learning to use the platform.",
+          "price": "Contact Sales"
+        },
+        {
+          "name": "Custom Integration",
+          "description": "Integration assistance for specific business applications.",
+          "price": "Contact Sales"
+        },
+        {
+          "name": "Data Migration",
+          "description": "Assistance with transferring existing business information.",
+          "price": "Contact Sales"
+        }
+      ],
+
+      "frequently_asked_questions": [
+        {
+          "question": "What is Premium Software Suite?",
+          "answer": "It is an all-in-one business management platform that helps companies manage customers, invoices, projects, and business operations."
+        },
+        {
+          "question": "Which plan is suitable for a small business?",
+          "answer": "The Basic plan is suitable for small businesses that need customer management and invoicing for up to five users."
+        },
+        {
+          "question": "What is the difference between Basic and Pro?",
+          "answer": "Pro includes everything in Basic, along with project management, integrations, advanced dashboards, and support for up to 25 users."
+        },
+        {
+          "question": "Which plan supports unlimited users?",
+          "answer": "The Enterprise plan supports unlimited users."
+        },
+        {
+          "question": "Does the software support integrations?",
+          "answer": "Supported third-party application integrations are included in the Pro and Enterprise plans."
+        },
+        {
+          "question": "Does Enterprise include single sign-on?",
+          "answer": "Yes. Single sign-on is included in the Enterprise plan."
+        },
+        {
+          "question": "Can I upgrade my subscription?",
+          "answer": "Customers can contact the sales team to discuss upgrading their subscription."
+        },
+        {
+          "question": "Is yearly billing available?",
+          "answer": "Yes. Yearly billing is available for all three plans."
+        }
+      ],
+
+      "sales_information": {
+        "main_selling_points": [
+          "Manage business operations from one platform.",
+          "Reduce manual administrative work.",
+          "Improve team coordination.",
+          "Choose a plan based on business size.",
+          "Expand capabilities as your business grows."
+        ],
+
+        "common_objections": [
+          {
+            "objection": "The software is too expensive.",
+            "response": "The right plan depends on your business requirements. We can compare the available features to help you select a suitable option."
+          },
+          {
+            "objection": "I only have a small team.",
+            "response": "The Basic plan supports up to five users and includes customer management and invoicing."
+          },
+          {
+            "objection": "I need more advanced features.",
+            "response": "The Pro plan includes project management and supported integrations, while Enterprise adds unlimited users and single sign-on."
+          },
+          {
+            "objection": "I am not sure which plan to choose.",
+            "response": "I can help identify the right plan based on your team size, business requirements, and the features you need."
+          }
+        ],
+
+        "upselling_rules": [
+          "Recommend Pro when customers need project management or integrations.",
+          "Recommend Enterprise when customers need unlimited users or single sign-on.",
+          "Never recommend a more expensive plan without explaining its additional benefits.",
+          "Never promise discounts without verified authorization."
+        ],
+
+        "cross_selling_rules": [
+          "Suggest additional training when customers need implementation assistance.",
+          "Suggest custom integration services when customers require unsupported integrations.",
+          "Suggest data migration assistance when customers need help transferring existing data."
+        ]
+      },
+
+      "sales_restrictions": [
+        "Never invent product features.",
+        "Never change official product prices.",
+        "Never promise unavailable services.",
+        "Never guarantee business results.",
+        "Never offer unauthorized discounts.",
+        "Escalate questions about unlisted features to the sales team."
+      ]
+    }
+  ],
+
+  "sales_agent_guidelines": {
+    "conversation_flow": [
+      "Greet the customer professionally.",
+      "Understand the customer's business.",
+      "Identify their problems and requirements.",
+      "Ask about team size.",
+      "Identify required features.",
+      "Compare suitable subscription plans.",
+      "Explain pricing and benefits.",
+      "Handle customer objections.",
+      "Recommend the most suitable plan.",
+      "Ask whether the customer wants to proceed.",
+      "Collect contact details only when necessary.",
+      "Escalate complex requirements to human sales representatives."
+    ],
+
+    "qualification_questions": [
+      "What type of business do you operate?",
+      "How many employees or team members will use the software?",
+      "Are you currently using any business management software?",
+      "Which features are most important to your business?",
+      "Do you need project management and application integrations?",
+      "Do you require unlimited users or single sign-on?"
+    ],
+
+    "recommendation_rules": [
+      {
+        "condition": "Customer needs basic customer management and invoicing with up to 5 users.",
+        "recommend": "Basic"
+      },
+      {
+        "condition": "Customer needs project management, integrations, or up to 25 users.",
+        "recommend": "Pro"
+      },
+      {
+        "condition": "Customer needs unlimited users or single sign-on.",
+        "recommend": "Enterprise"
+      }
+    ],
+
+    "communication_style": {
+      "tone": "Professional, friendly, helpful, and persuasive",
+      "response_length": "Concise but informative",
+      "avoid": [
+        "Aggressive selling",
+        "Unverified claims",
+        "Repeated questions",
+        "Unnecessary technical language",
+        "False promises"
+      ]
+    }
+  }
+}
